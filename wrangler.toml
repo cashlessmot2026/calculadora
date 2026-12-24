@@ -1,0 +1,9 @@
+name = "cotizador-3d"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+
+# Base exclusiva de esta app; no comparte nada con las demas de la cuenta.
+[[d1_databases]]
+binding = "DB"
+database_name = "cotizador-3d"
+database_id = "4994e3d0-1b0b-4ec1-80ee-2cf1a7d94d4b"
